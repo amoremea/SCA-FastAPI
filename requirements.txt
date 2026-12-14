@@ -12,7 +12,7 @@ defusedxml==0.7.1
 dnspython==2.9.2
 dotenv==0.9.9
 email_validator==2.2.0
-fastapi==0.168.0
+fastapi==0.167.0
 fastapi-cli==0.0.7
 filelock==4.4.2
 greenlet==3.2.3
